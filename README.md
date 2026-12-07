@@ -1,5 +1,7 @@
 # Alphabet Meadow — Interactive 3D ABC Adventure
 
+**Play Live in Browser:** https://shivvpokhariya-lgtm.github.io/alphabet-meadow/
+
 A tactile, Montessori-inspired 3D alphabet learning game for children (`A–Z`), built with Three.js, Web Audio API, Web Speech API, and custom SVG illustrations.
 
 ## Features
